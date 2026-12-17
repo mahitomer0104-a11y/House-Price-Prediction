@@ -22,13 +22,19 @@ The main goal of this project is to analyze housing data and build a predictive 
 - Data Visualization
 
 ## Dataset
-The dataset contains housing information such as:
-- Bedrooms
-- Bathrooms
-- Square Foot Living Area
-- Floors
-- Lot Size
-- House Price
+The dataset contains 5,000+ records with the following features:
+
+Average Area Income
+
+Average Area House Age
+
+Average Area Number of Rooms
+
+Average Area Number of Bedrooms
+
+Area Population
+
+Target variable: Price
 
 ## Machine Learning Algorithm
 - Linear Regression
